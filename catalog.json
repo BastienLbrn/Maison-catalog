@@ -1,653 +1,780 @@
 {
-  "Démolition": [
+  "demolition": [
     {
-      "labelKey": "priceCatalog.removalAndDisposalOfAll",
+      "fr": "Dépose et évacuation de tous les équipements présents dans l'appartement",
+      "en": "Removal and disposal of all existing fixtures in the apartment",
       "unit": "forfait",
       "price": 500
     },
     {
-      "labelKey": "priceCatalog.removalAndDisposalOfA",
+      "fr": "Dépose et évacuation d'une cloison en placoplâtre",
+      "en": "Removal and disposal of a plasterboard partition",
       "unit": "forfait",
       "price": 500
     },
     {
-      "labelKey": "priceCatalog.removalOfExistingCeilingWood",
+      "fr": "Dépose plafond existant (lambris bois, dalle polystyrène, plafond tendu ou PVC)",
+      "en": "Removal of existing ceiling (wood panelling, polystyrene tiles, stretched or PVC ceiling)",
       "unit": "squareMeter",
       "price": 16
     },
     {
-      "labelKey": "priceCatalog.removalOfExistingFloatingParquet",
+      "fr": "Dépose du parquet flottant ou de la moquette existante",
+      "en": "Removal of existing floating parquet or carpet",
       "unit": "squareMeter",
       "price": 15
     },
     {
-      "labelKey": "priceCatalog.removalAndDisposalOfAn",
+      "fr": "Dépose et évacuation d'un bloc-porte intérieur",
+      "en": "Removal and disposal of an interior door unit",
       "unit": "unit",
       "price": 120
     },
     {
-      "labelKey": "priceCatalog.removalOfExistingTiling",
+      "fr": "Dépose du carrelage existant",
+      "en": "Removal of existing tiling",
       "unit": "squareMeter",
       "price": 20
     },
     {
-      "labelKey": "priceCatalog.completeWallpaperStripping",
+      "fr": "Détapissage complet",
+      "en": "Complete wallpaper stripping",
       "unit": "squareMeter",
       "price": 12
     },
     {
-      "labelKey": "priceCatalog.removalOfBoilerAndComplete",
+      "fr": "Dépose chaudière et système de chauffage complet",
+      "en": "Removal of boiler and complete heating system",
       "unit": "forfait",
       "price": 1000
     }
   ],
-  "Plomberie": [
+  "plumbing": [
     {
-      "labelKey": "priceCatalog.flatRateTestOfThe",
+      "fr": "Forfait test de toute la plomberie de l'appartement",
+      "en": "Flat-rate test of the apartment's entire plumbing",
       "unit": "forfait",
       "price": 150
     },
     {
-      "labelKey": "priceCatalog.completeRemovalOfExistingWater",
+      "fr": "Suppression totale du réseau d'eau existant (Studio – T2)",
+      "en": "Complete removal of existing water network (Studio – T2)",
       "unit": "forfait",
       "price": 800
     },
     {
-      "labelKey": "priceCatalog.completeRemovalOfExistingWater2",
+      "fr": "Suppression totale du réseau d'eau existant (T3 – T4)",
+      "en": "Complete removal of existing water network (T3 – T4)",
       "unit": "forfait",
       "price": 1000
     },
     {
-      "labelKey": "priceCatalog.completeRemovalOfExistingWater3",
+      "fr": "Suppression totale du réseau d'eau existant (T5 – T6)",
+      "en": "Complete removal of existing water network (T5 – T6)",
       "unit": "forfait",
       "price": 1300
     },
     {
-      "labelKey": "priceCatalog.relocationOfAnExistingWater",
+      "fr": "Déplacement d'une arrivée d'eau existante",
+      "en": "Relocation of an existing water supply",
       "unit": "unit",
       "price": 350
     },
     {
-      "labelKey": "priceCatalog.creationOfACompleteWater",
+      "fr": "Création réseau d'eau complet",
+      "en": "Creation of a complete water network",
       "unit": "unit",
       "price": 8000
     },
     {
-      "labelKey": "priceCatalog.modificationOfWaterSuppliesAnd",
+      "fr": "Modification des arrivées et évacuations pour création d'une cuisine",
+      "en": "Modification of water supplies and drains to create a kitchen",
       "unit": "forfait",
       "price": 2000
     },
     {
-      "labelKey": "priceCatalog.modificationOfWaterSuppliesAnd2",
+      "fr": "Modification des arrivées et évacuations pour création d'une salle de bain",
+      "en": "Modification of water supplies and drains to create a bathroom",
       "unit": "forfait",
       "price": 2000
     }
   ],
-  "Électricité": [
+  "electricity": [
     {
-      "labelKey": "priceCatalog.bringingUpToCodeAfter",
+      "fr": "Mise aux normes suite à diagnostic (déplacement tableau, reprise appareillage, 2 radiateurs inertie 1000 W, hotte)",
+      "en": "Bringing up to code after inspection (panel relocation, rewiring of fittings, 2 inertia radiators 1000 W, range hood)",
       "unit": "forfait",
       "price": 1892
     },
     {
-      "labelKey": "priceCatalog.relocationOfTheElectricalPanel",
+      "fr": "Déplacement du tableau électrique à hauteur réglementaire 1 m 80",
+      "en": "Relocation of the electrical panel to the regulatory height of 1.80 m",
       "unit": "forfait",
       "price": 500
     },
     {
-      "labelKey": "priceCatalog.installationOfAPanelCut",
+      "fr": "Création d'un système de coupure du tableau (≤ 1 m 80)",
+      "en": "Installation of a panel cut-off system (≤ 1.80 m)",
       "unit": "forfait",
       "price": 400
     },
     {
-      "labelKey": "priceCatalog.installationOrReplacementOfA",
+      "fr": "Création ou remplacement d'un différentiel 30 mA (manque de terre)",
+      "en": "Installation or replacement of a 30 mA residual-current device (missing earth)",
       "unit": "forfait",
       "price": 300
     },
     {
-      "labelKey": "priceCatalog.completeReplacementOfTheElectrical",
+      "fr": "Remplacement complet du tableau électrique – Studio (2 rangées)",
+      "en": "Complete replacement of the electrical panel – Studio (2 rows)",
       "unit": "forfait",
       "price": 750
     },
     {
-      "labelKey": "priceCatalog.completeReplacementOfTheElectrical2",
+      "fr": "Remplacement complet du tableau électrique – T2 (3 rangées)",
+      "en": "Complete replacement of the electrical panel – T2 (3 rows)",
       "unit": "forfait",
       "price": 900
     },
     {
-      "labelKey": "priceCatalog.completeReplacementOfTheElectrical3",
+      "fr": "Remplacement complet du tableau électrique – T3 (3 rangées)",
+      "en": "Complete replacement of the electrical panel – T3 (3 rows)",
       "unit": "forfait",
       "price": 1000
     },
     {
-      "labelKey": "priceCatalog.completeReplacementOfTheElectrical4",
+      "fr": "Remplacement complet du tableau électrique – T4 (3 rangées)",
+      "en": "Complete replacement of the electrical panel – T4 (3 rows)",
       "unit": "forfait",
       "price": 1200
     },
     {
-      "labelKey": "priceCatalog.completeReplacementOfTheElectrical5",
+      "fr": "Remplacement complet du tableau électrique – T5 (4 rangées)",
+      "en": "Complete replacement of the electrical panel – T5 (4 rows)",
       "unit": "forfait",
       "price": 1400
     },
     {
-      "labelKey": "priceCatalog.completeReplacementOfTheElectrical6",
+      "fr": "Remplacement complet du tableau électrique – T6 (4 rangées)",
+      "en": "Complete replacement of the electrical panel – T6 (4 rows)",
       "unit": "forfait",
       "price": 2500
     },
     {
-      "labelKey": "priceCatalog.installationOfACeilingLight",
+      "fr": "Création d'un plafonnier (ligne, tranchée et rebouchage inclus)",
+      "en": "Installation of a ceiling light (wiring, chasing and filling included)",
       "unit": "forfait",
       "price": 400
     },
     {
-      "labelKey": "priceCatalog.installationOfANewElectrical",
+      "fr": "Création d'une nouvelle ligne électrique (tranchée et rebouchage inclus)",
+      "en": "Installation of a new electrical line (chasing and filling included)",
       "unit": "forfait",
       "price": 350
     },
     {
-      "labelKey": "priceCatalog.installationOfANewElectrical2",
+      "fr": "Création d'une nouvelle ligne électrique (goulotte PVC blanc)",
+      "en": "Installation of a new electrical line (white PVC trunking)",
       "unit": "forfait",
       "price": 200
     },
     {
-      "labelKey": "priceCatalog.replacementOfAllWiringDevices",
+      "fr": "Remplacement de tout l'appareillage – Studio",
+      "en": "Replacement of all wiring devices – Studio",
       "unit": "forfait",
       "price": 450
     },
     {
-      "labelKey": "priceCatalog.replacementOfAllWiringDevices2",
+      "fr": "Remplacement de tout l'appareillage – T2",
+      "en": "Replacement of all wiring devices – T2",
       "unit": "forfait",
       "price": 750
     },
     {
-      "labelKey": "priceCatalog.replacementOfAllWiringDevices3",
+      "fr": "Remplacement de tout l'appareillage – T3",
+      "en": "Replacement of all wiring devices – T3",
       "unit": "forfait",
       "price": 750
     },
     {
-      "labelKey": "priceCatalog.replacementOfAllWiringDevices4",
+      "fr": "Remplacement de tout l'appareillage – T4",
+      "en": "Replacement of all wiring devices – T4",
       "unit": "forfait",
       "price": 900
     },
     {
-      "labelKey": "priceCatalog.replacementOfAllWiringDevices5",
+      "fr": "Remplacement de tout l'appareillage – T5",
+      "en": "Replacement of all wiring devices – T5",
       "unit": "forfait",
       "price": 1150
     },
     {
-      "labelKey": "priceCatalog.replacementOfAllWiringDevices6",
+      "fr": "Remplacement de tout l'appareillage – T6",
+      "en": "Replacement of all wiring devices – T6",
       "unit": "forfait",
       "price": 2000
     },
     {
-      "labelKey": "priceCatalog.electricInertiaRadiatorStoneOr",
+      "fr": "Radiateur électrique à inertie pierre ou fluide (1000 W)",
+      "en": "Electric inertia radiator, stone or fluid (1000 W)",
       "unit": "unit",
       "price": 300
     },
     {
-      "labelKey": "priceCatalog.electricInertiaRadiatorStoneOr2",
+      "fr": "Radiateur électrique à inertie pierre ou fluide (1500 W)",
+      "en": "Electric inertia radiator, stone or fluid (1500 W)",
       "unit": "unit",
       "price": 450
     },
     {
-      "labelKey": "priceCatalog.electricInertiaRadiatorStoneOr3",
+      "fr": "Radiateur électrique à inertie pierre ou fluide (2000 W)",
+      "en": "Electric inertia radiator, stone or fluid (2000 W)",
       "unit": "unit",
       "price": 600
     },
     {
-      "labelKey": "priceCatalog.ledSpotlightOrLightFixture",
+      "fr": "Spot LED ou luminaire",
+      "en": "LED spotlight or light fixture",
       "unit": "unit",
       "price": 70
     },
     {
-      "labelKey": "priceCatalog.installationOfAWoodStove",
+      "fr": "Pose d'un poêle à bois",
+      "en": "Installation of a wood stove",
       "unit": "unit",
       "price": 5000
     },
     {
-      "labelKey": "priceCatalog.electricalComplianceCertificateConsuel",
+      "fr": "Réalisation d'un Consuel de conformité électrique",
+      "en": "Electrical compliance certificate (Consuel)",
       "unit": "forfait",
       "price": 250
     }
   ],
-  "Chauffage": [
+  "heating": [
     {
-      "labelKey": "priceCatalog.flatRateInspectionOfExisting",
+      "fr": "Forfait vérification des éléments existants (radiateur, chaudière, VMC, ballon)",
+      "en": "Flat-rate inspection of existing equipment (radiator, boiler, ventilation unit, water tank)",
       "unit": "forfait",
       "price": 150
     },
     {
-      "labelKey": "priceCatalog.hotWaterTank100L",
+      "fr": "Ballon d'eau chaude 100 L",
+      "en": "Hot water tank 100 L",
       "unit": "unit",
       "price": 700
     },
     {
-      "labelKey": "priceCatalog.thermodynamicHotWaterTank150",
+      "fr": "Ballon d'eau chaude thermodynamique 150 L",
+      "en": "Thermodynamic hot water tank 150 L",
       "unit": "unit",
       "price": 2500
     },
     {
-      "labelKey": "priceCatalog.hotWaterTank200L",
+      "fr": "Ballon d'eau chaude 200 L",
+      "en": "Hot water tank 200 L",
       "unit": "unit",
       "price": 1000
     },
     {
-      "labelKey": "priceCatalog.hotWaterTank250L",
+      "fr": "Ballon d'eau chaude 250 L",
+      "en": "Hot water tank 250 L",
       "unit": "unit",
       "price": 1200
     },
     {
-      "labelKey": "priceCatalog.condensingBoilerWithHotWater",
+      "fr": "Chaudière à condensation avec production d'eau chaude (Studio – T2)",
+      "en": "Condensing boiler with hot water production (Studio – T2)",
       "unit": "unit",
       "price": 3000
     },
     {
-      "labelKey": "priceCatalog.condensingBoilerWithHotWater2",
+      "fr": "Chaudière à condensation avec production d'eau chaude (T3 – T4)",
+      "en": "Condensing boiler with hot water production (T3 – T4)",
       "unit": "unit",
       "price": 3500
     },
     {
-      "labelKey": "priceCatalog.condensingBoilerWithHotWater3",
+      "fr": "Chaudière à condensation avec production d'eau chaude (T5 – T6)",
+      "en": "Condensing boiler with hot water production (T5 – T6)",
       "unit": "unit",
       "price": 4000
     },
     {
-      "labelKey": "priceCatalog.condensingBoilerWithoutHotWater",
+      "fr": "Chaudière à condensation sans production d'eau chaude (Studio – T2)",
+      "en": "Condensing boiler without hot water production (Studio – T2)",
       "unit": "unit",
       "price": 2500
     },
     {
-      "labelKey": "priceCatalog.condensingBoilerWithoutHotWater2",
+      "fr": "Chaudière à condensation sans production d'eau chaude (T3 – T4)",
+      "en": "Condensing boiler without hot water production (T3 – T4)",
       "unit": "unit",
       "price": 3000
     },
     {
-      "labelKey": "priceCatalog.condensingBoilerWithoutHotWater3",
+      "fr": "Chaudière à condensation sans production d'eau chaude (T5 – T6)",
+      "en": "Condensing boiler without hot water production (T5 – T6)",
       "unit": "unit",
       "price": 3500
     },
     {
-      "labelKey": "priceCatalog.annualGasBoilerMaintenanceContract",
+      "fr": "Contrat d'entretien annuel chaudière gaz",
+      "en": "Annual gas boiler maintenance contract",
       "unit": "forfait",
       "price": 150
     },
     {
-      "labelKey": "priceCatalog.bleedingAndRefillingOfAll",
+      "fr": "Purge et remise en eau de tous les radiateurs en fonte",
+      "en": "Bleeding and refilling of all cast-iron radiators",
       "unit": "forfait",
       "price": 300
     },
     {
-      "labelKey": "priceCatalog.replacementOfTheVentilationUnit",
+      "fr": "Remplacement de la VMC par une VMC hygroréglable type B",
+      "en": "Replacement of the ventilation unit with a humidity-controlled type B unit",
       "unit": "unit",
       "price": 850
     }
   ],
-  "Salle de bain": [
+  "bathroom": [
     {
-      "labelKey": "priceCatalog.wallTilingJoints25",
+      "fr": "Faïence murale en carrelage (joints ≤ 2,5 mm, baguettes d'angle)",
+      "en": "Wall tiling (joints ≤ 2.5 mm, corner trims)",
       "unit": "squareMeter",
       "price": 40
     },
     {
-      "labelKey": "priceCatalog.extraFlatShowerTray80",
+      "fr": "Receveur de douche extra-plat 80 × 80 cm",
+      "en": "Extra-flat shower tray 80 × 80 cm",
       "unit": "unit",
       "price": 550
     },
     {
-      "labelKey": "priceCatalog.extraFlatShowerTray90",
+      "fr": "Receveur de douche extra-plat 90 × 90 cm",
+      "en": "Extra-flat shower tray 90 × 90 cm",
       "unit": "unit",
       "price": 600
     },
     {
-      "labelKey": "priceCatalog.extraFlatShowerTray902",
+      "fr": "Receveur de douche extra-plat 90 × 120 cm",
+      "en": "Extra-flat shower tray 90 × 120 cm",
       "unit": "unit",
       "price": 680
     },
     {
-      "labelKey": "priceCatalog.showerScreen80Cm",
+      "fr": "Paroi de douche 80 cm",
+      "en": "Shower screen 80 cm",
       "unit": "unit",
       "price": 450
     },
     {
-      "labelKey": "priceCatalog.showerScreen90Cm",
+      "fr": "Paroi de douche 90 cm",
+      "en": "Shower screen 90 cm",
       "unit": "unit",
       "price": 500
     },
     {
-      "labelKey": "priceCatalog.showerScreen100Cm",
+      "fr": "Paroi de douche 100 cm",
+      "en": "Shower screen 100 cm",
       "unit": "unit",
       "price": 550
     },
     {
-      "labelKey": "priceCatalog.showerScreen120Cm",
+      "fr": "Paroi de douche 120 cm",
+      "en": "Shower screen 120 cm",
       "unit": "unit",
       "price": 600
     },
     {
-      "labelKey": "priceCatalog.thermostaticShowerColumn40Safety",
+      "fr": "Colonne de douche thermostatique (butée 40°, jet pluie)",
+      "en": "Thermostatic shower column (40° safety stop, rain jet)",
       "unit": "unit",
       "price": 450
     },
     {
-      "labelKey": "priceCatalog.bathtubWithTaps",
+      "fr": "Baignoire avec robinetterie",
+      "en": "Bathtub with taps",
       "unit": "unit",
       "price": 900
     },
     {
-      "labelKey": "priceCatalog.singleBasinVanityUnitWith",
+      "fr": "Meuble simple vasque avec robinetterie et miroir",
+      "en": "Single-basin vanity unit with taps and mirror",
       "unit": "unit",
       "price": 850
     },
     {
-      "labelKey": "priceCatalog.doubleBasinVanityUnitWith",
+      "fr": "Meuble double vasque avec robinetterie et miroir",
+      "en": "Double-basin vanity unit with taps and mirror",
       "unit": "unit",
       "price": 1200
     },
     {
-      "labelKey": "priceCatalog.electricTowelRail",
+      "fr": "Porte-serviette électrique",
+      "en": "Electric towel rail",
       "unit": "unit",
       "price": 250
     },
     {
-      "labelKey": "priceCatalog.floorStandingToiletWithDual",
+      "fr": "WC à poser double commande avec abattant neuf",
+      "en": "Floor-standing toilet with dual flush and new seat",
       "unit": "unit",
       "price": 450
     },
     {
-      "labelKey": "priceCatalog.5MmAntiLimescaleGlass",
+      "fr": "Pare-baignoire en verre 5 mm anticalcaire",
+      "en": "5 mm anti-limescale glass bath screen",
       "unit": "unit",
       "price": 320
     },
     {
-      "labelKey": "priceCatalog.completeBathroomPackage",
+      "fr": "Forfait salle de bain complète",
+      "en": "Complete bathroom package",
       "unit": "forfait",
       "price": 4000
     }
   ],
-  "Cuisine": [
+  "kitchen": [
     {
-      "labelKey": "priceCatalog.completeFittedKitchenStudio",
+      "fr": "Cuisine équipée complète – Studio",
+      "en": "Complete fitted kitchen – Studio",
       "unit": "forfait",
       "price": 3200
     },
     {
-      "labelKey": "priceCatalog.completeFittedKitchenT2",
+      "fr": "Cuisine équipée complète – T2",
+      "en": "Complete fitted kitchen – T2",
       "unit": "forfait",
       "price": 3000
     },
     {
-      "labelKey": "priceCatalog.completeFittedKitchenT3",
+      "fr": "Cuisine équipée complète – T3",
+      "en": "Complete fitted kitchen – T3",
       "unit": "forfait",
       "price": 4200
     },
     {
-      "labelKey": "priceCatalog.completeFittedKitchenT4",
+      "fr": "Cuisine équipée complète – T4",
+      "en": "Complete fitted kitchen – T4",
       "unit": "forfait",
       "price": 4800
     },
     {
-      "labelKey": "priceCatalog.completeFittedKitchenT5",
+      "fr": "Cuisine équipée complète – T5",
+      "en": "Complete fitted kitchen – T5",
       "unit": "forfait",
       "price": 5200
     },
     {
-      "labelKey": "priceCatalog.completeFittedKitchenT6",
+      "fr": "Cuisine équipée complète – T6",
+      "en": "Complete fitted kitchen – T6",
       "unit": "forfait",
       "price": 6500
     },
     {
-      "labelKey": "priceCatalog.repaintingOfExistingWoodenCabinet",
+      "fr": "Reprise peinture de façade bois existante (ponçage inclus)",
+      "en": "Repainting of existing wooden cabinet fronts (sanding included)",
       "unit": "unit",
       "price": 30
     },
     {
-      "labelKey": "priceCatalog.replacementOfExistingKitchenCabinet",
+      "fr": "Remplacement des façades de cuisine existante",
+      "en": "Replacement of existing kitchen cabinet fronts",
       "unit": "forfait",
       "price": 600
     },
     {
-      "labelKey": "priceCatalog.replacementOfCabinetHandles",
+      "fr": "Remplacement des poignées de façade",
+      "en": "Replacement of cabinet handles",
       "unit": "forfait",
       "price": 150
     },
     {
-      "labelKey": "priceCatalog.tiledBacksplash",
+      "fr": "Crédence en carrelage",
+      "en": "Tiled backsplash",
       "unit": "forfait",
       "price": 400
     },
     {
-      "labelKey": "priceCatalog.rangeHoodSplashback",
+      "fr": "Fond de hotte",
+      "en": "Range hood splashback",
       "unit": "unit",
       "price": 120
     },
     {
-      "labelKey": "priceCatalog.pyrolyticOven",
+      "fr": "Four à pyrolyse",
+      "en": "Pyrolytic oven",
       "unit": "unit",
       "price": 550
     },
     {
-      "labelKey": "priceCatalog.fridgeFreezer",
+      "fr": "Réfrigérateur avec congélateur",
+      "en": "Fridge-freezer",
       "unit": "unit",
       "price": 350
     },
     {
-      "labelKey": "priceCatalog.charcoalFilterRangeHood",
+      "fr": "Hotte à charbon",
+      "en": "Charcoal-filter range hood",
       "unit": "unit",
       "price": 180
     },
     {
-      "labelKey": "priceCatalog.dishwasher",
+      "fr": "Lave-vaisselle",
+      "en": "Dishwasher",
       "unit": "unit",
       "price": 550
     },
     {
-      "labelKey": "priceCatalog.inductionHob",
+      "fr": "Plaque à induction",
+      "en": "Induction hob",
       "unit": "unit",
       "price": 450
     }
   ],
-  "Menuiseries": [
+  "joinery": [
     {
-      "labelKey": "priceCatalog.replacementOfExistingWoodenShutters",
+      "fr": "Remplacement des volets bois existants",
+      "en": "Replacement of existing wooden shutters",
       "unit": "unit",
       "price": 400
     },
     {
-      "labelKey": "priceCatalog.sandingAndPaintingOfExisting",
+      "fr": "Ponçage et peinture des volets bois existants",
+      "en": "Sanding and painting of existing wooden shutters",
       "unit": "unit",
       "price": 300
     },
     {
-      "labelKey": "priceCatalog.aluminiumPictureWindowDoubleGlazing",
+      "fr": "Fenêtre panoramique alu double vitrage 0,5 × 1,8 m (maçonnerie incluse)",
+      "en": "Aluminium picture window, double glazing 0.5 × 1.8 m (masonry included)",
       "unit": "unit",
       "price": 1400
     },
     {
-      "labelKey": "priceCatalog.sandingAndPaintingOfExterior",
+      "fr": "Ponçage et peinture des garde-corps bois extérieurs",
+      "en": "Sanding and painting of exterior wooden railings",
       "unit": "linearMeter",
       "price": 15
     },
     {
-      "labelKey": "priceCatalog.woodenEntranceDoor3Point",
+      "fr": "Porte d'entrée bois 3 points de fermeture 80 × 200",
+      "en": "Wooden entrance door, 3-point locking, 80 × 200",
       "unit": "unit",
       "price": 2500
     },
     {
-      "labelKey": "priceCatalog.solidCoreWoodenDoorUnit",
+      "fr": "Bloc-porte bois à âme pleine, largeur 70 cm",
+      "en": "Solid-core wooden door unit, width 70 cm",
       "unit": "unit",
       "price": 250
     },
     {
-      "labelKey": "priceCatalog.solidCoreWoodenDoorUnit2",
+      "fr": "Bloc-porte bois à âme pleine, largeur 80 cm",
+      "en": "Solid-core wooden door unit, width 80 cm",
       "unit": "unit",
       "price": 280
     },
     {
-      "labelKey": "priceCatalog.solidCoreWoodenDoorUnit3",
+      "fr": "Bloc-porte bois à âme pleine, largeur 90 cm",
+      "en": "Solid-core wooden door unit, width 90 cm",
       "unit": "unit",
       "price": 300
     },
     {
-      "labelKey": "priceCatalog.slidingDoorWithTrackSystem",
+      "fr": "Porte coulissante avec système, largeur 70 cm",
+      "en": "Sliding door with track system, width 70 cm",
       "unit": "unit",
       "price": 350
     },
     {
-      "labelKey": "priceCatalog.slidingDoorWithTrackSystem2",
+      "fr": "Porte coulissante avec système, largeur 80 cm",
+      "en": "Sliding door with track system, width 80 cm",
       "unit": "unit",
       "price": 400
     },
     {
-      "labelKey": "priceCatalog.slidingDoorWithTrackSystem3",
+      "fr": "Porte coulissante avec système, largeur 90 cm",
+      "en": "Sliding door with track system, width 90 cm",
       "unit": "unit",
       "price": 450
     },
     {
-      "labelKey": "priceCatalog.slidingClosetDoorWidth130",
+      "fr": "Porte de placard coulissante, largeur 130 cm",
+      "en": "Sliding closet door, width 130 cm",
       "unit": "unit",
       "price": 300
     },
     {
-      "labelKey": "priceCatalog.slidingClosetDoorWidth150",
+      "fr": "Porte de placard coulissante, largeur 150 cm",
+      "en": "Sliding closet door, width 150 cm",
       "unit": "unit",
       "price": 350
     },
     {
-      "labelKey": "priceCatalog.replacementOfTheEntranceDoor",
+      "fr": "Remplacement de la serrure de la porte d'entrée",
+      "en": "Replacement of the entrance door lock",
       "unit": "unit",
       "price": 200
     },
     {
-      "labelKey": "priceCatalog.fullHeightGlassPartition3",
+      "fr": "Verrière toute hauteur 3 vantaux",
+      "en": "Full-height glass partition, 3 panels",
       "unit": "unit",
       "price": 750
     },
     {
-      "labelKey": "priceCatalog.fullHeightGlassPartition4",
+      "fr": "Verrière toute hauteur 4 vantaux",
+      "en": "Full-height glass partition, 4 panels",
       "unit": "unit",
       "price": 850
     },
     {
-      "labelKey": "priceCatalog.fullHeightGlassPartition5",
+      "fr": "Verrière toute hauteur 5 vantaux",
+      "en": "Full-height glass partition, 5 panels",
       "unit": "unit",
       "price": 950
     }
   ],
-  "Divers": [
+  "miscellaneous": [
     {
-      "labelKey": "priceCatalog.contingencyBudget",
+      "fr": "Budget imprévus",
+      "en": "Contingency budget",
       "unit": "forfait",
       "price": 10000
     },
     {
-      "labelKey": "priceCatalog.sewerageDrainage",
+      "fr": "Assainissement",
+      "en": "Sewerage / drainage",
       "unit": "forfait",
       "price": 12000
     },
     {
-      "labelKey": "priceCatalog.completeEndOfWorksCleaning",
+      "fr": "Ménage complet de fin de chantier (Studio – T2)",
+      "en": "Complete end-of-works cleaning (Studio – T2)",
       "unit": "forfait",
       "price": 150
     },
     {
-      "labelKey": "priceCatalog.completeEndOfWorksCleaning2",
+      "fr": "Ménage complet de fin de chantier (T3 – T4)",
+      "en": "Complete end-of-works cleaning (T3 – T4)",
       "unit": "forfait",
       "price": 400
     },
     {
-      "labelKey": "priceCatalog.completeEndOfWorksCleaning3",
+      "fr": "Ménage complet de fin de chantier (T5 – T6)",
+      "en": "Complete end-of-works cleaning (T5 – T6)",
       "unit": "forfait",
       "price": 500
     }
   ],
-  "Home staging": [
+  "homeStaging": [
     {
-      "labelKey": "priceCatalog.furnitureSupplyStudio",
+      "fr": "Fourniture meubles – Studio",
+      "en": "Furniture supply – Studio",
       "unit": "unit",
       "price": 3950
     },
     {
-      "labelKey": "priceCatalog.furnitureAssemblyStudio",
+      "fr": "Montage meubles – Studio",
+      "en": "Furniture assembly – Studio",
       "unit": "unit",
       "price": 400
     },
     {
-      "labelKey": "priceCatalog.furnitureSupplyT1",
+      "fr": "Fourniture meubles – T1",
+      "en": "Furniture supply – T1",
       "unit": "unit",
       "price": 3950
     },
     {
-      "labelKey": "priceCatalog.furnitureAssemblyT1",
+      "fr": "Montage meubles – T1",
+      "en": "Furniture assembly – T1",
       "unit": "unit",
       "price": 400
     },
     {
-      "labelKey": "priceCatalog.furnitureSupplyT2",
+      "fr": "Fourniture meubles – T2",
+      "en": "Furniture supply – T2",
       "unit": "unit",
       "price": 4630
     },
     {
-      "labelKey": "priceCatalog.furnitureAssemblyT2",
+      "fr": "Montage meubles – T2",
+      "en": "Furniture assembly – T2",
       "unit": "unit",
       "price": 475
     },
     {
-      "labelKey": "priceCatalog.furnitureSupplyT3",
+      "fr": "Fourniture meubles – T3",
+      "en": "Furniture supply – T3",
       "unit": "unit",
       "price": 6300
     },
     {
-      "labelKey": "priceCatalog.furnitureAssemblyT3",
+      "fr": "Montage meubles – T3",
+      "en": "Furniture assembly – T3",
       "unit": "unit",
       "price": 650
     },
     {
-      "labelKey": "priceCatalog.furnitureSupplyT4",
+      "fr": "Fourniture meubles – T4",
+      "en": "Furniture supply – T4",
       "unit": "unit",
       "price": 7600
     },
     {
-      "labelKey": "priceCatalog.furnitureAssemblyT4",
+      "fr": "Montage meubles – T4",
+      "en": "Furniture assembly – T4",
       "unit": "unit",
       "price": 750
     },
     {
-      "labelKey": "priceCatalog.furnitureSupplyT5",
+      "fr": "Fourniture meubles – T5",
+      "en": "Furniture supply – T5",
       "unit": "unit",
       "price": 9000
     },
     {
-      "labelKey": "priceCatalog.furnitureAssemblyT5",
+      "fr": "Montage meubles – T5",
+      "en": "Furniture assembly – T5",
       "unit": "unit",
       "price": 900
     },
     {
-      "labelKey": "priceCatalog.furnitureSupplyT6",
+      "fr": "Fourniture meubles – T6",
+      "en": "Furniture supply – T6",
       "unit": "unit",
       "price": 10150
     },
     {
-      "labelKey": "priceCatalog.furnitureAssemblyT6",
+      "fr": "Montage meubles – T6",
+      "en": "Furniture assembly – T6",
       "unit": "unit",
       "price": 1500
     },
     {
-      "labelKey": "priceCatalog.balconyFitOut",
+      "fr": "Aménagement balcon",
+      "en": "Balcony fit-out",
       "unit": "unit",
       "price": 150
     },
     {
-      "labelKey": "priceCatalog.terraceFitOut",
+      "fr": "Aménagement terrasse",
+      "en": "Terrace fit-out",
       "unit": "unit",
       "price": 300
     },
     {
-      "labelKey": "priceCatalog.gardenLandscaping",
+      "fr": "Aménagement jardin",
+      "en": "Garden landscaping",
       "unit": "unit",
       "price": 350
     },
     {
-      "labelKey": "priceCatalog.barFitOut",
+      "fr": "Aménagement bar",
+      "en": "Bar fit-out",
       "unit": "unit",
       "price": 80
     }
